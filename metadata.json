@@ -1,0 +1,5 @@
+{
+  "name": "System Purge: Infinite Runtime",
+  "description": "A high-octane 2D roguelike survival game where you play as a rogue process fighting against a corrupted operating system. Survive waves of glitches, upgrade your code, and override the kernel.",
+  "requestFramePermissions": []
+}
